@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "model": "elo-baseline-0.1 + scoring-context-0.1",
-  "generatedAt": "2026-12-24T17:50:09.460599+00:00",
+  "generatedAt": "2026-12-25T17:51:48.781248+00:00",
   "source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
   "season": 2026,
   "assumptions": {
@@ -15,9 +15,9 @@
     "scoringPriorPPG": 22.5
   },
   "validation": {
-    "sampleGames": 1079,
+    "sampleGames": 1080,
     "brier": 0.2257,
-    "marginMAE": 10.3,
+    "marginMAE": 10.29,
     "experimentalTotalMAE": 10.72,
     "note": "Chronological one-step-ahead evaluation from 2023; fixed assumptions, not independently optimized or tested for profitability. Score context is a simple rolling average, not a calibrated totals model."
   },
@@ -5852,9 +5852,9 @@
       "week": "16",
       "home": "PHI",
       "away": "HOU",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "final",
+      "homeScore": 13.0,
+      "awayScore": 17.0,
       "homeWin": 0.5538,
       "projectedMargin": 1.5,
       "homeElo": 1478.2,
@@ -6289,6 +6289,58 @@
       }
     },
     {
+      "id": "2026_17_WAS_JAX",
+      "date": "2027-01-02",
+      "week": "17",
+      "home": "JAX",
+      "away": "WAS",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "homeWin": 0.6952,
+      "projectedMargin": 5.7,
+      "homeElo": 1560.9,
+      "awayElo": 1472.7,
+      "scoringContext": {
+        "projectedHomePoints": 23.2,
+        "projectedAwayPoints": 20.2,
+        "projectedTotal": 43.5,
+        "homeOffensePPG": 26.0,
+        "awayOffensePPG": 22.2,
+        "homeDefenseAllowedPPG": 18.2,
+        "awayDefenseAllowedPPG": 20.5,
+        "homeSampleGames": 8,
+        "awaySampleGames": 8,
+        "status": "experimental-not-calibrated"
+      }
+    },
+    {
+      "id": "2026_17_KC_LAC",
+      "date": "2027-01-02",
+      "week": "17",
+      "home": "LAC",
+      "away": "KC",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "homeWin": 0.4279,
+      "projectedMargin": -2.0,
+      "homeElo": 1438.2,
+      "awayElo": 1543.7,
+      "scoringContext": {
+        "projectedHomePoints": 19.9,
+        "projectedAwayPoints": 24.8,
+        "projectedTotal": 44.7,
+        "homeOffensePPG": 21.0,
+        "awayOffensePPG": 23.8,
+        "homeDefenseAllowedPPG": 25.8,
+        "awayDefenseAllowedPPG": 18.8,
+        "homeSampleGames": 8,
+        "awaySampleGames": 8,
+        "status": "experimental-not-calibrated"
+      }
+    },
+    {
       "id": "2026_17_BUF_MIA",
       "date": "2027-01-03",
       "week": "17",
@@ -6315,32 +6367,6 @@
       }
     },
     {
-      "id": "2026_17_DEN_NE",
-      "date": "2027-01-03",
-      "week": "17",
-      "home": "NE",
-      "away": "DEN",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
-      "homeWin": 0.5038,
-      "projectedMargin": 0.1,
-      "homeElo": 1557.1,
-      "awayElo": 1609.5,
-      "scoringContext": {
-        "projectedHomePoints": 22.2,
-        "projectedAwayPoints": 24.8,
-        "projectedTotal": 47.0,
-        "homeOffensePPG": 22.3,
-        "awayOffensePPG": 26.1,
-        "homeDefenseAllowedPPG": 23.6,
-        "awayDefenseAllowedPPG": 22.0,
-        "homeSampleGames": 8,
-        "awaySampleGames": 8,
-        "status": "experimental-not-calibrated"
-      }
-    },
-    {
       "id": "2026_17_IND_CLE",
       "date": "2027-01-03",
       "week": "17",
@@ -6361,32 +6387,6 @@
         "awayOffensePPG": 19.0,
         "homeDefenseAllowedPPG": 20.7,
         "awayDefenseAllowedPPG": 23.1,
-        "homeSampleGames": 8,
-        "awaySampleGames": 8,
-        "status": "experimental-not-calibrated"
-      }
-    },
-    {
-      "id": "2026_17_KC_LAC",
-      "date": "2027-01-03",
-      "week": "17",
-      "home": "LAC",
-      "away": "KC",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
-      "homeWin": 0.4279,
-      "projectedMargin": -2.0,
-      "homeElo": 1438.2,
-      "awayElo": 1543.7,
-      "scoringContext": {
-        "projectedHomePoints": 19.9,
-        "projectedAwayPoints": 24.8,
-        "projectedTotal": 44.7,
-        "homeOffensePPG": 21.0,
-        "awayOffensePPG": 23.8,
-        "homeDefenseAllowedPPG": 25.8,
-        "awayDefenseAllowedPPG": 18.8,
         "homeSampleGames": 8,
         "awaySampleGames": 8,
         "status": "experimental-not-calibrated"
@@ -6549,32 +6549,6 @@
       }
     },
     {
-      "id": "2026_17_WAS_JAX",
-      "date": "2027-01-03",
-      "week": "17",
-      "home": "JAX",
-      "away": "WAS",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
-      "homeWin": 0.6952,
-      "projectedMargin": 5.7,
-      "homeElo": 1560.9,
-      "awayElo": 1472.7,
-      "scoringContext": {
-        "projectedHomePoints": 23.2,
-        "projectedAwayPoints": 20.2,
-        "projectedTotal": 43.5,
-        "homeOffensePPG": 26.0,
-        "awayOffensePPG": 22.2,
-        "homeDefenseAllowedPPG": 18.2,
-        "awayDefenseAllowedPPG": 20.5,
-        "homeSampleGames": 8,
-        "awaySampleGames": 8,
-        "status": "experimental-not-calibrated"
-      }
-    },
-    {
       "id": "2026_17_LV_ARI",
       "date": "2027-01-03",
       "week": "17",
@@ -6635,18 +6609,44 @@
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
-      "homeWin": 0.7646,
-      "projectedMargin": 8.2,
+      "homeWin": 0.7759,
+      "projectedMargin": 8.6,
       "homeElo": 1627.9,
-      "awayElo": 1478.2,
+      "awayElo": 1467.1,
       "scoringContext": {
-        "projectedHomePoints": 27.5,
-        "projectedAwayPoints": 21.0,
-        "projectedTotal": 48.5,
+        "projectedHomePoints": 26.6,
+        "projectedAwayPoints": 20.7,
+        "projectedTotal": 47.2,
         "homeOffensePPG": 28.3,
-        "awayOffensePPG": 20.4,
+        "awayOffensePPG": 19.8,
         "homeDefenseAllowedPPG": 21.6,
-        "awayDefenseAllowedPPG": 26.6,
+        "awayDefenseAllowedPPG": 24.8,
+        "homeSampleGames": 8,
+        "awaySampleGames": 8,
+        "status": "experimental-not-calibrated"
+      }
+    },
+    {
+      "id": "2026_17_DEN_NE",
+      "date": "2027-01-03",
+      "week": "17",
+      "home": "NE",
+      "away": "DEN",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "homeWin": 0.5038,
+      "projectedMargin": 0.1,
+      "homeElo": 1557.1,
+      "awayElo": 1609.5,
+      "scoringContext": {
+        "projectedHomePoints": 22.2,
+        "projectedAwayPoints": 24.8,
+        "projectedTotal": 47.0,
+        "homeOffensePPG": 22.3,
+        "awayOffensePPG": 26.1,
+        "homeDefenseAllowedPPG": 23.6,
+        "awayDefenseAllowedPPG": 22.0,
         "homeSampleGames": 8,
         "awaySampleGames": 8,
         "status": "experimental-not-calibrated"
@@ -6661,18 +6661,18 @@
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
-      "homeWin": 0.625,
-      "projectedMargin": 3.5,
+      "homeWin": 0.6099,
+      "projectedMargin": 3.1,
       "homeElo": 1529.4,
-      "awayElo": 1495.6,
+      "awayElo": 1506.7,
       "scoringContext": {
-        "projectedHomePoints": 22.6,
-        "projectedAwayPoints": 22.9,
-        "projectedTotal": 45.5,
+        "projectedHomePoints": 22.0,
+        "projectedAwayPoints": 22.7,
+        "projectedTotal": 44.8,
         "homeOffensePPG": 25.0,
-        "awayOffensePPG": 22.5,
+        "awayOffensePPG": 22.2,
         "homeDefenseAllowedPPG": 23.2,
-        "awayDefenseAllowedPPG": 20.2,
+        "awayDefenseAllowedPPG": 19.1,
         "homeSampleGames": 8,
         "awaySampleGames": 8,
         "status": "experimental-not-calibrated"
@@ -6947,18 +6947,18 @@
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
-      "homeWin": 0.5675,
-      "projectedMargin": 1.9,
+      "homeWin": 0.583,
+      "projectedMargin": 2.3,
       "homeElo": 1470.4,
-      "awayElo": 1478.2,
+      "awayElo": 1467.1,
       "scoringContext": {
-        "projectedHomePoints": 24.5,
-        "projectedAwayPoints": 21.8,
-        "projectedTotal": 46.2,
+        "projectedHomePoints": 23.6,
+        "projectedAwayPoints": 21.5,
+        "projectedTotal": 45.0,
         "homeOffensePPG": 22.3,
-        "awayOffensePPG": 20.4,
+        "awayOffensePPG": 19.8,
         "homeDefenseAllowedPPG": 23.2,
-        "awayDefenseAllowedPPG": 26.6,
+        "awayDefenseAllowedPPG": 24.8,
         "homeSampleGames": 8,
         "awaySampleGames": 8,
         "status": "experimental-not-calibrated"
@@ -7077,17 +7077,17 @@
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
-      "homeWin": 0.7349,
-      "projectedMargin": 7.1,
-      "homeElo": 1495.6,
+      "homeWin": 0.7471,
+      "projectedMargin": 7.5,
+      "homeElo": 1506.7,
       "awayElo": 1373.5,
       "scoringContext": {
-        "projectedHomePoints": 26.0,
-        "projectedAwayPoints": 22.4,
-        "projectedTotal": 48.3,
-        "homeOffensePPG": 22.5,
+        "projectedHomePoints": 25.8,
+        "projectedAwayPoints": 21.8,
+        "projectedTotal": 47.6,
+        "homeOffensePPG": 22.2,
         "awayOffensePPG": 24.5,
-        "homeDefenseAllowedPPG": 20.2,
+        "homeDefenseAllowedPPG": 19.1,
         "awayDefenseAllowedPPG": 29.4,
         "homeSampleGames": 8,
         "awaySampleGames": 8,
@@ -7153,20 +7153,16 @@
       "elo": 1518.6
     },
     {
+      "team": "HOU",
+      "elo": 1506.7
+    },
+    {
       "team": "OAK",
       "elo": 1497.2
     },
     {
-      "team": "HOU",
-      "elo": 1495.6
-    },
-    {
       "team": "CAR",
       "elo": 1490.4
-    },
-    {
-      "team": "PHI",
-      "elo": 1478.2
     },
     {
       "team": "WAS",
@@ -7183,6 +7179,10 @@
     {
       "team": "BAL",
       "elo": 1467.2
+    },
+    {
+      "team": "PHI",
+      "elo": 1467.1
     },
     {
       "team": "TB",
