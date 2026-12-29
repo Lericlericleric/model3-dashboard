@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "model": "elo-baseline-0.1 + scoring-context-0.1",
-  "generatedAt": "2026-12-28T21:35:55.955636+00:00",
+  "generatedAt": "2026-12-29T18:57:00.983933+00:00",
   "source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
   "season": 2026,
   "assumptions": {
@@ -15,10 +15,10 @@
     "scoringPriorPPG": 22.5
   },
   "validation": {
-    "sampleGames": 1094,
-    "brier": 0.2261,
-    "marginMAE": 10.3,
-    "experimentalTotalMAE": 10.73,
+    "sampleGames": 1095,
+    "brier": 0.226,
+    "marginMAE": 10.29,
+    "experimentalTotalMAE": 10.74,
     "note": "Chronological one-step-ahead evaluation from 2023; fixed assumptions, not independently optimized or tested for profitability. Score context is a simple rolling average, not a calibrated totals model."
   },
   "games": [
@@ -6242,9 +6242,9 @@
       "week": "16",
       "home": "DET",
       "away": "NYG",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "final",
+      "homeScore": 17.0,
+      "awayScore": 10.0,
       "homeWin": 0.7362,
       "projectedMargin": 7.1,
       "homeElo": 1593.7,
@@ -6479,18 +6479,18 @@
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
-      "homeWin": 0.5451,
-      "projectedMargin": 1.3,
+      "homeWin": 0.5526,
+      "projectedMargin": 1.5,
       "homeElo": 1446.8,
-      "awayElo": 1470.4,
+      "awayElo": 1465.1,
       "scoringContext": {
-        "projectedHomePoints": 25.5,
-        "projectedAwayPoints": 26.0,
-        "projectedTotal": 51.5,
+        "projectedHomePoints": 25.3,
+        "projectedAwayPoints": 25.3,
+        "projectedTotal": 50.6,
         "homeOffensePPG": 27.8,
-        "awayOffensePPG": 22.3,
+        "awayOffensePPG": 20.9,
         "homeDefenseAllowedPPG": 29.8,
-        "awayDefenseAllowedPPG": 23.2,
+        "awayDefenseAllowedPPG": 22.8,
         "homeSampleGames": 8,
         "awaySampleGames": 8,
         "status": "experimental-not-calibrated"
@@ -6583,18 +6583,18 @@
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
-      "homeWin": 0.5664,
-      "projectedMargin": 1.9,
+      "homeWin": 0.5589,
+      "projectedMargin": 1.6,
       "homeElo": 1585.1,
-      "awayElo": 1593.7,
+      "awayElo": 1598.9,
       "scoringContext": {
-        "projectedHomePoints": 23.3,
-        "projectedAwayPoints": 23.8,
-        "projectedTotal": 47.1,
+        "projectedHomePoints": 23.1,
+        "projectedAwayPoints": 23.7,
+        "projectedTotal": 46.8,
         "homeOffensePPG": 26.3,
-        "awayOffensePPG": 25.6,
+        "awayOffensePPG": 25.4,
         "homeDefenseAllowedPPG": 22.0,
-        "awayDefenseAllowedPPG": 20.3,
+        "awayDefenseAllowedPPG": 19.9,
         "homeSampleGames": 8,
         "awaySampleGames": 8,
         "status": "experimental-not-calibrated"
@@ -6791,18 +6791,18 @@
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
-      "homeWin": 0.4764,
-      "projectedMargin": -0.7,
+      "homeWin": 0.4688,
+      "projectedMargin": -0.9,
       "homeElo": 1522.3,
-      "awayElo": 1593.7,
+      "awayElo": 1598.9,
       "scoringContext": {
-        "projectedHomePoints": 22.8,
-        "projectedAwayPoints": 24.5,
-        "projectedTotal": 47.2,
+        "projectedHomePoints": 22.5,
+        "projectedAwayPoints": 24.4,
+        "projectedTotal": 46.9,
         "homeOffensePPG": 25.2,
-        "awayOffensePPG": 25.6,
+        "awayOffensePPG": 25.4,
         "homeDefenseAllowedPPG": 23.3,
-        "awayDefenseAllowedPPG": 20.3,
+        "awayDefenseAllowedPPG": 19.9,
         "homeSampleGames": 8,
         "awaySampleGames": 8,
         "status": "experimental-not-calibrated"
@@ -6947,17 +6947,17 @@
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
-      "homeWin": 0.583,
-      "projectedMargin": 2.3,
-      "homeElo": 1470.4,
+      "homeWin": 0.5756,
+      "projectedMargin": 2.1,
+      "homeElo": 1465.1,
       "awayElo": 1467.1,
       "scoringContext": {
-        "projectedHomePoints": 23.6,
-        "projectedAwayPoints": 21.5,
-        "projectedTotal": 45.0,
-        "homeOffensePPG": 22.3,
+        "projectedHomePoints": 22.9,
+        "projectedAwayPoints": 21.3,
+        "projectedTotal": 44.2,
+        "homeOffensePPG": 20.9,
         "awayOffensePPG": 19.8,
-        "homeDefenseAllowedPPG": 23.2,
+        "homeDefenseAllowedPPG": 22.8,
         "awayDefenseAllowedPPG": 24.8,
         "homeSampleGames": 8,
         "awaySampleGames": 8,
@@ -7109,12 +7109,12 @@
       "elo": 1601.8
     },
     {
-      "team": "DEN",
-      "elo": 1598.7
+      "team": "DET",
+      "elo": 1598.9
     },
     {
-      "team": "DET",
-      "elo": 1593.7
+      "team": "DEN",
+      "elo": 1598.7
     },
     {
       "team": "CHI",
@@ -7173,16 +7173,16 @@
       "elo": 1475.7
     },
     {
-      "team": "NYG",
-      "elo": 1470.4
-    },
-    {
       "team": "TB",
       "elo": 1469.1
     },
     {
       "team": "PHI",
       "elo": 1467.1
+    },
+    {
+      "team": "NYG",
+      "elo": 1465.1
     },
     {
       "team": "CLE",
