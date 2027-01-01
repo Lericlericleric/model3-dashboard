@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "model": "elo-baseline-0.1 + scoring-context-0.1",
-  "generatedAt": "2026-12-31T18:53:56.287972+00:00",
+  "generatedAt": "2027-01-01T18:56:10.952542+00:00",
   "source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
   "season": 2026,
   "assumptions": {
@@ -15,10 +15,10 @@
     "scoringPriorPPG": 22.5
   },
   "validation": {
-    "sampleGames": 1095,
-    "brier": 0.226,
+    "sampleGames": 1096,
+    "brier": 0.2259,
     "marginMAE": 10.29,
-    "experimentalTotalMAE": 10.74,
+    "experimentalTotalMAE": 10.75,
     "note": "Chronological one-step-ahead evaluation from 2023; fixed assumptions, not independently optimized or tested for profitability. Score context is a simple rolling average, not a calibrated totals model."
   },
   "games": [
@@ -6268,9 +6268,9 @@
       "week": "17",
       "home": "CIN",
       "away": "BAL",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "final",
+      "homeScore": 37.0,
+      "awayScore": 30.0,
       "homeWin": 0.6493,
       "projectedMargin": 4.3,
       "homeElo": 1527.7,
@@ -6739,17 +6739,17 @@
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
-      "homeWin": 0.6675,
-      "projectedMargin": 4.8,
-      "homeElo": 1527.7,
+      "homeWin": 0.6764,
+      "projectedMargin": 5.1,
+      "homeElo": 1534.7,
       "awayElo": 1461.6,
       "scoringContext": {
-        "projectedHomePoints": 22.9,
-        "projectedAwayPoints": 21.5,
-        "projectedTotal": 44.4,
-        "homeOffensePPG": 25.2,
+        "projectedHomePoints": 23.0,
+        "projectedAwayPoints": 22.0,
+        "projectedTotal": 45.0,
+        "homeOffensePPG": 25.4,
         "awayOffensePPG": 20.4,
-        "homeDefenseAllowedPPG": 22.6,
+        "homeDefenseAllowedPPG": 23.7,
         "awayDefenseAllowedPPG": 20.6,
         "homeSampleGames": 8,
         "awaySampleGames": 8,
@@ -6973,15 +6973,15 @@
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
-      "homeWin": 0.5101,
-      "projectedMargin": 0.3,
-      "homeElo": 1475.7,
+      "homeWin": 0.5,
+      "projectedMargin": -0.0,
+      "homeElo": 1468.7,
       "awayElo": 1523.7,
       "scoringContext": {
-        "projectedHomePoints": 19.9,
+        "projectedHomePoints": 20.8,
         "projectedAwayPoints": 22.0,
-        "projectedTotal": 41.9,
-        "homeOffensePPG": 21.2,
+        "projectedTotal": 42.8,
+        "homeOffensePPG": 22.8,
         "awayOffensePPG": 18.2,
         "homeDefenseAllowedPPG": 25.8,
         "awayDefenseAllowedPPG": 18.7,
@@ -7142,7 +7142,7 @@
     },
     {
       "team": "CIN",
-      "elo": 1527.7
+      "elo": 1534.7
     },
     {
       "team": "PIT",
@@ -7169,12 +7169,12 @@
       "elo": 1486.9
     },
     {
-      "team": "BAL",
-      "elo": 1475.7
-    },
-    {
       "team": "TB",
       "elo": 1469.1
+    },
+    {
+      "team": "BAL",
+      "elo": 1468.7
     },
     {
       "team": "PHI",
